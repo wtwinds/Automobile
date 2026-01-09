@@ -1,0 +1,70 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.navbar {
+    height: 60px;
+}
+
+.container-main {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.card-shadow {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    border: none;
+}
+
+.kpi-card {
+    height: 120px;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.kpi-icon {
+    font-size: 42px;
+    opacity: 0.9;
+}
+
+.bg-total {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.bg-low {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.bg-pending {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.bg-out {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.table thead {
+    background-color: #f1f3f5;
+}
+
+.form-card {
+    max-width: 650px;
+    margin: auto;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+    /* 👈 yahin size control hoga */
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .chart-container {
+        height: 240px;
+    }
+}
